@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travelo — Travel Webpage</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  
+  <!-- Glide.js -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Glide.js/3.6.0/css/glide.core.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Glide.js/3.6.0/css/glide.theme.min.css" />
+  
+  <!-- Lightbox -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" />
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+    <!-- Navigation -->
+  <nav class="nav" id="navbar">
+    <div class="nav__logo">
+      <span class="nav__logo-dot"></span>
+      Travelo
+    </div>
+    <ul class="nav__links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#stats">Insights</a></li>
+    </ul>
+    <div class="nav__cta">
+      <a href="#" class="btn btn--outline">Sign Up</a>
+      <a href="#" class="btn btn--primary">Login</a>
+    </div>
+    <button class="nav__hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero__bg">
+      <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1800&q=80" alt="Hero landscape" />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow" data-aos="fade-down" data-aos-delay="100">TRAVELO</p>
+      <h1 class="hero__title" data-aos="fade-up" data-aos-delay="200">
+        Discover Your Next Adventure
+      </h1>
+      <p class="hero__sub" data-aos="fade-up" data-aos-delay="350">
+        Enjoy exclusive offers and best prices for satisfying travel experiences!
+      </p>
+
+      <!-- Search Bar -->
+      <div class="search-bar" data-aos="fade-up" data-aos-delay="450">
+        <div class="search-bar__tabs">
+          <button class="search-tab active">✈ Flight</button>
+          <button class="search-tab">Hotel</button>
+          <button class="search-tab">Car</button>
+          <button class="search-tab">Event</button>
+        </div>
+        <div class="search-bar__fields">
+          <div class="search-field">
+            <label>Destination</label>
+            <input type="text" placeholder="City Or Destination" />
+          </div>
+          <div class="search-field">
+            <label>Check-In</label>
+            <input type="date" />
+          </div>
+          <div class="search-field">
+            <label>Check-Out</label>
+            <input type="date" />
+          </div>
+          <div class="search-field">
+            <label>Travelers</label>
+            <input type="text" placeholder="Add Guests" />
+          </div>
+          <button class="btn btn--search">Search</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Destinations -->
+  <section class="destinations" id="destinations">
+    <div class="section-header" data-aos="fade-up">
+      <h2 class="section-title">Dive Into The Beauty<br />Of The World</h2>
+      <div class="section-nav">
+        <button class="glide__arrow-custom" data-glide-dir="<">&#8592;</button>
+        <button class="glide__arrow-custom active-arrow" data-glide-dir=">">&#8594;</button>
+      </div>
+    </div>
+
+    <!-- Glide.js -->
+    <div class="glide" id="destinationsGlide" data-aos="fade-up" data-aos-delay="150">
+      <div class="glide__track" data-glide-el="track">
+        <ul class="glide__slides">
+          <li class="glide__slide">
+            <div class="dest-card">
+              <img src="assets/images/bali.jpg" alt="Bali Island" />
+              <div class="dest-card__info">
+                <h3>Bali Island</h3>
+                <p>🌏 Bali, Indonesia</p>
+                <span class="dest-card__price">$224 <small>/person</small></span>
+              </div>
+            </div>
+          </li>
+          <li class="glide__slide">
+            <div class="dest-card">
+              <img src="assets/images/coron.jpg" alt="Coron Island" />
+              <div class="dest-card__info">
+                <h3>Coron</h3>
+                <p>🌏 El Nido, Philippines</p>
+                <span class="dest-card__price">$390 <small>/person</small></span>
+              </div>
+            </div>
+          </li>
+          <li class="glide__slide">
+            <div class="dest-card">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80" alt="Maldives" />
+              <div class="dest-card__info">
+                <h3>Maldives Atoll</h3>
+                <p>🌏 South Malé, Maldives</p>
+                <span class="dest-card__price">$510 <small>/person</small></span>
+              </div>
+            </div>
+          </li>
+          <li class="glide__slide">
+            <div class="dest-card">
+              <img src="assets/images/tokyo.jpg" alt="Tokyo" />
+              <div class="dest-card__info">
+                <h3>Tokyo</h3>
+                <p>🌏 Tokyo, Japan</p>
+                <span class="dest-card__price">$620 <small>/person</small></span>
+              </div>
+            </div>
+          </li>
+          <li class="glide__slide">
+            <div class="dest-card">
+              <img src="assets/images/patagonia.jpg" alt="Patagonia" />
+              <div class="dest-card__info">
+                <h3>Patagonia Trek</h3>
+                <p>🌏 Torres del Paine, Chile</p>
+                <span class="dest-card__price">$840 <small>/person</small></span>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <!-- NOTE: Glide.js slider ends here -->
+  </section>
+
+
+  <!-- Packages -->
+  <section class="packages" id="packages">
+    <div class="packages__left" data-aos="fade-right">
+      <img src="assets/images/hiker.jpg" alt="Explorer" class="packages__img" />
+      <div class="packages__badge">
+        <span>⭐ 4.9</span> Rated by 12,000+ travelers
+      </div>
+    </div>
+    <div class="packages__right" data-aos="fade-left" data-aos-delay="150">
+      <p class="eyebrow">TRAVEL PACKAGES</p>
+      <h2>Unique Travel Packages<br />For Every Explorer.</h2>
+      <p class="packages__desc">Enjoy exclusive deals and the best prices for satisfying travel packages. We offer the best value to every explorer.</p>
+      <ul class="packages__features">
+        <li data-aos="fade-left" data-aos-delay="200">
+          <span class="feature-icon">📋</span>
+          <div>
+            <strong>Flexible Plan</strong>
+            <p>Customise your trip from start to finish with ease.</p>
+          </div>
+        </li>
+        <li data-aos="fade-left" data-aos-delay="280">
+          <span class="feature-icon">🗺️</span>
+          <div>
+            <strong>Best Choice Destinations</strong>
+            <p>Curated gems across six continents.</p>
+          </div>
+        </li>
+        <li data-aos="fade-left" data-aos-delay="360">
+          <span class="feature-icon">🧭</span>
+          <div>
+            <strong>Expert Local Guide</strong>
+            <p>Knowledgeable guides that bring each place to life.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  
+  <!-- Lightbox -->
+  <section class="gallery" id="gallery">
+    <div class="section-header center" data-aos="fade-up">
+      <p class="eyebrow">EXPLORE THE WORLD</p>
+      <h2>A Glimpse Into Paradise</h2>
+    </div>
+
+    <!-- Lightbox gallery — images open fullscreen on click -->
+    <div class="gallery__grid" data-aos="fade-up" data-aos-delay="100">
+      <a href="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600&q=90"
+         data-lightbox="travel-gallery" data-title="Swiss Alps — A majestic mountain wonderland" class="gallery__item gallery__item--large">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=700&q=80" alt="Swiss Alps" />
+        <div class="gallery__caption">Swiss Alps</div>
+      </a>
+      <a href="assets/images/bali.jpg"
+         data-lightbox="travel-gallery" data-title="Bali, Indonesia — Island of the Gods" class="gallery__item">
+        <img src="assets/images/bali.jpg" alt="Bali" />
+        <div class="gallery__caption">Bali, Indonesia</div>
+      </a>
+      <a href="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600&q=90"
+         data-lightbox="travel-gallery" data-title="Maldives — Crystal blue paradise" class="gallery__item">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500&q=80" alt="Maldives" />
+        <div class="gallery__caption">Maldives</div>
+      </a>
+      <a href="assets/images/coron.jpg"
+         data-lightbox="travel-gallery" data-title="Coron, Philippines — Sunset" class="gallery__item">
+        <img src="assets/images/coron.jpg" alt="Coron" />
+        <div class="gallery__caption">El Nido, Philippines</div>
+      </a>
+      <a href="assets/images/patagonia.jpg"
+         data-lightbox="travel-gallery" data-title="Patagonia, Chile — The edge of the Earth" class="gallery__item">
+        <img src="assets/images/patagonia.jpg" alt="Patagonia" />
+        <div class="gallery__caption">Patagonia</div>
+      </a>
+    </div>
+  </section>
+
+
+  <!-- Stats Section -->
+  <section class="stats" id="stats">
+    <div class="section-header center" data-aos="fade-up">
+      <p class="eyebrow">TRAVEL INSIGHTS</p>
+      <h2>Data-Driven Adventures</h2>
+      <p class="section-sub">Real numbers from real explorers around the globe</p>
+    </div>
+
+    <!-- Chart.js -->
+    <div class="stats__grid">
+      <div class="stats__card" data-aos="fade-up" data-aos-delay="100">
+        <h4>Popular Travel Months</h4>
+        <p class="stats__card-sub">Monthly bookings across all destinations</p>
+        <canvas id="bookingsChart" height="220"></canvas>
+      </div>
+      <div class="stats__card" data-aos="fade-up" data-aos-delay="200">
+        <h4>Top Destination Regions</h4>
+        <p class="stats__card-sub">Breakdown of bookings by region</p>
+        <canvas id="regionsChart" height="220"></canvas>
+      </div>
+    </div>
+
+    <!-- KPI Counters -->
+    <div class="kpis" data-aos="fade-up" data-aos-delay="100">
+      <div class="kpi"><span class="kpi__num">48K+</span><span>Happy Travelers</span></div>
+      <div class="kpi"><span class="kpi__num">120+</span><span>Destinations</span></div>
+      <div class="kpi"><span class="kpi__num">15yr</span><span>Experience</span></div>
+      <div class="kpi"><span class="kpi__num">98%</span><span>Satisfaction Rate</span></div>
+    </div>
+  </section> 
+
+  <!-- CTA Banner -->
+  <section class="cta-banner" data-aos="fade-up">
+    <img src="assets/images/mountains.jpg" alt="Adventure" class="cta-banner__bg" />
+    <div class="cta-banner__overlay"></div>
+    <div class="cta-banner__content">
+      <p class="eyebrow light">TRAVELO</p>
+      <h2>Choose Your Adventure, We're Ready To Make It Happen.</h2>
+      <div class="cta-banner__actions">
+        <a href="#" class="btn btn--white">Sign Up</a>
+        <a href="#" class="btn btn--ghost">Learn More →</a>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="nav__logo"><span class="nav__logo-dot"></span>Travelo</div>
+        <p>Your trusted companion for unforgettable journeys around the globe.</p>
+      </div>
+
+      <div class="footer__links-group">
+        <h5>Product</h5>
+        <ul>
+          <li><a href="#">Destinations</a></li>
+          <li><a href="#">Packages</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Reviews</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__links-group">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer__links-group">
+        <h5>Legal</h5>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer__bottom">
+      <p>© 2024 Travelo. All rights reserved.</p>
+      <p>Established 2026</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <!-- jQuery -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+  <!-- Lightbox -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+
+  <!-- Glide.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Glide.js/3.6.0/glide.min.js"></script>
+
+  <!-- AOS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+
+  <script src="main.js"></script>
+</body>
+</html>
